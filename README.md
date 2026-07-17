@@ -59,7 +59,7 @@ rok-retail-analytics/
 ### 1. Install Dependencies
 Clone the repository and install the Python dependencies (`Python 3.9+` required):
 ```bash
-git clone https://github.com/yourusername/rok-retail-analytics.git
+git clone https://github.com/dhruva35/rok-retail-analytics.git
 cd rok-retail-analytics
 pip install -r requirements.txt
 ```
