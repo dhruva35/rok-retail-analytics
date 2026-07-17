@@ -1,0 +1,43 @@
+# =============================================================================
+# ROK Retail Analytics — Configuration Template
+# =============================================================================
+# INSTRUCTIONS:
+#   1. Copy this file to config.yaml:   cp config.example.yaml config.yaml
+#   2. Fill in your actual credentials
+#   3. NEVER commit config.yaml to Git (it's in .gitignore)
+# =============================================================================
+
+ssh:
+  username: YOUR_SSH_USERNAME
+  password: YOUR_SSH_PASSWORD
+  host: YOUR_SSH_HOST
+
+git_credentials:
+  Your-Git-User:
+    username: YOUR_GIT_USERNAME
+    token: YOUR_GITHUB_PERSONAL_ACCESS_TOKEN
+
+Jobs:
+  job1:
+    scripts:
+      - local: ./job1/patch1.sh
+        remote: /home/pi/
+        delete: true
+  job2:
+    files:
+      - local: ./job2/counting_camera_check.py
+        remote: /home/pi/retail_footfall_counting/
+    scripts:
+      - local: ./job2/script.sh
+        remote: /home/pi/
+        delete: true
+  job3:
+    files:
+      - local: ./job3/config.py
+        remote: /home/pi/retail_footfall_counting/
+      - local: ./job3/gemini_client.py
+        remote: /home/pi/retail_footfall_counting/tasks
+    scripts:
+      - local: ./job3/script.sh
+        remote: /home/pi
+        delete: true
